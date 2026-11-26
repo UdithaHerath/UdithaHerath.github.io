@@ -543,21 +543,6 @@ footer .container {
     flex-wrap: wrap
 }
 
-.page-views {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 6px 9px;
-    border: 1px solid var(--line);
-    background: rgba(255, 255, 255, .4)
-}
-
-.page-views img {
-    height: 18px;
-    width: auto;
-    display: block
-}
-
 @media(max-width:800px) {
     .nav-links {
         display: none
